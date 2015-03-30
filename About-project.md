@@ -10,3 +10,5 @@ Includes practical tasks and problem solving on the subject passed to gain knowl
 Includes execution of tests or examinations in order to ensure that the student has learned and correctly understood the material needed to be monitored.
 
 AutomataTheory consist of three program modules,each of which solves one of the learning objectives. 
+
+# Structure
