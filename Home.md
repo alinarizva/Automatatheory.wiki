@@ -13,6 +13,6 @@ List of topics covered in the system:
 
 # Relative pages:
 1. [About project](https://github.com/alinarizva/Automatatheory/wiki/About-project "About project")
-2. Developing process.
+2. [Developing process](https://github.com/alinarizva/Automatatheory/wiki/Developing-process "Developing process")
 3. [Instructions](https://github.com/alinarizva/Automatatheory/wiki/Instructions "Instructions")
 4. Documentation
