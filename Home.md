@@ -12,7 +12,7 @@ List of topics covered in the system:
 6. The programmable logic arrays.
 
 # Relative pages:
-1. About project
+1. [About project](https://github.com/alinarizva/Automatatheory/wiki/About-project "About project")
 2. Developing process.
 3. Instructions
 4. Documentation
