@@ -32,7 +32,7 @@ Purpose: demonstration lecture materials students.
 5. The matrix realization of the firmware machine.
 6. The programmable logic arrays.
 
-## Practical module.
+## Practical module
 Purpose: To provide students the opportunity to test in practice the theoretical knowledge and provide practical skills of work with abstract Mealy and Moore machines.
 
 Tasks:
@@ -49,7 +49,7 @@ A set of practical work as part of a training system includes practical exercise
 
 The developed software makes the process of studying the discipline more effective and easier in many respects it provides a visual process, the maximum partition transformations machines on elementary operations and the availability of detailed comments to each step of the work.
 
-## Control module.
+## Control module
 Purpose: control and self-test students' knowledge.
 
 Consists of a platform for testing, allows you to upload and edit tests in the format .tht and tests the relevant topics of lectures.
