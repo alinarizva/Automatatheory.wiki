@@ -11,8 +11,14 @@ List of topics covered in the system:
 5. The matrix realization of the firmware machine.
 6. The programmable logic arrays.
 
-# Relative pages:
+## Relative pages:
 1. [About project](https://github.com/alinarizva/Automatatheory/wiki/About-project "About project")
 2. [Developing process](https://github.com/alinarizva/Automatatheory/wiki/Developing-process "Developing process")
 3. [Instructions](https://github.com/alinarizva/Automatatheory/wiki/Instructions "Instructions")
 4. [Documentation](https://github.com/alinarizva/Automatatheory/wiki/Documentation "Documentation")
+
+## Platform support
+* Windows 7
+* Windows 8/8.1
+* Solaris (v.10-11)
+* Ubuntu (v.10-14)
