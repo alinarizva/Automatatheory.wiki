@@ -60,3 +60,10 @@ Features:
 2. References and links to lecture materials on the results of the test.
 3. Provides interactive jobs
 4. Protected against hacking
+
+#Publications & notififications
+* Rizvanova A.R. The training system for laboratory works on the course "Automata Theory"   
+Proceedings of the youth section of "Information Technology" under the XXI Scientific and Technical Conference "Telematics - 2014". - St. Petersburg, 2014. - P. 46-48. - ISBN 978-5-7577-0455-5. Article reviewed Russian
+
+* Rizvanova A.R. "Interactive training system for practical works on the course "Automata Theory""   
+VI Scientific and Practical Conference of Young Scientists "Computational Systems and Networks (Mayorovskie reading)." St. Petersburg. 12/11/2014  - Presentation
