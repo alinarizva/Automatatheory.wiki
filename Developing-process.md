@@ -31,7 +31,7 @@ Readiness for the modules:
 
 # About developers
 
-* ### Ojiganov Alexander Arkadyevich 
+* ### Ojiganov Alexandr Arkadyevich 
   St. Petersburg State University of Information Technologies, Mechanics and Optics, doctor of technical sciences, professor.      
   
   Information and methodological support for the project. Drafting tests and lectures.
