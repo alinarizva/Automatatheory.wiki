@@ -12,3 +12,22 @@ Includes execution of tests or examinations in order to ensure that the student 
 AutomataTheory consist of three program modules,each of which solves one of the learning objectives. 
 
 # Structure
+Generalizations, the structure of the project shown at figure
+![](https://cloud.githubusercontent.com/assets/11041617/6910366/6d86957c-d75a-11e4-8368-a19d63bbcabe.png)  
+
+  Thus, the educational system consists of three parts: lecture, laboratory and practical modules, each of which fulfills its educational function. Module are atomic, i.e. if desired, each of them can be used separately and independently from each other, but there is an interface that unites them and makes navigating between them is transparent to the user.
+
+##Lecture module
+Purpose: demonstration lecture materials students.      
+* Consists of a platform that allows to upload and edit lectures in .html format and list of lectures.    
+* Navigation is performed with an interactive table of contents. 
+* Each lecture is associated with the current test subjects, and, if available, with practical work.
+
+List of available lectures:    
+
+1. Abstract machines.
+2. Structural machines.
+3. Operator scheme algorithms. The firmware.
+4. Synthesis firmware machine on the graph-scheme of algorithm.
+5. The matrix realization of the firmware machine.
+6. The programmable logic arrays.
